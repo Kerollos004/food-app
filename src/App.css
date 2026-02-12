@@ -1,0 +1,16 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import "tailwindcss";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all .4s ease;
+  outline: none;
+}
+a{
+  display: inline-block;
+  text-decoration: none;
+}
+img{
+  object-fit: cover;
+}

@@ -1,0 +1,37 @@
+.dark .rec-cont {
+    background-color: rgb(64, 63, 63);
+
+}
+.selected-rec {
+    border-radius: 20px;
+    background-color: rgb(156, 164, 164);
+    overflow: hidden;
+    width: 500px;
+    max-width: 90%;
+}
+.selected-rec h3{
+    padding: 20px;
+}
+.selected-rec img{
+    height: 250px;
+    width: 100%;
+}
+.selected-rec:hover{
+    box-shadow: 0 0 20px rgb(144, 176, 176);
+}
+.selected-rec a {
+    width: 100%;
+}
+.rec:hover img{
+    transform: scale(1.1);
+}
+.recs-wrap{
+    display: flex;
+    padding: 30px;
+    border-top: 1px solid;
+    margin-top: 20px;
+}
+.recs-wrap .selected-rec img{
+    height: 150px;
+}
+
